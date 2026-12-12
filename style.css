@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #172554;
+}
+
+header h2 {
+    color: #60a5fa;
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* Home */
+#home {
+    min-height: 85vh;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#home h3 {
+    color: #60a5fa;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+#home h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+#home h1 span {
+    color: #60a5fa;
+}
+
+#home h2 {
+    color: #93c5fd;
+    margin-bottom: 20px;
+}
+
+#home p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+#home a {
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    width: fit-content;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background: #60a5fa;
+    transform: translateY(-3px);
+}
+
+/* Other sections */
+section:not(#home) {
+    padding: 65px 10%;
+}
+
+section:not(#home) h2 {
+    color: #60a5fa;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+section:not(#home) p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    background: #172554;
+    text-align: center;
+    padding: 25px;
+    color: #cbd5e1;
+}
+
+/* Mobile design */
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    #home h1 {
+        font-size: 36px;
+    }
+}
+
